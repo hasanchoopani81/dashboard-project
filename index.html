@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>داشبورد</title>
+    <!--? boot -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css"
+        integrity="sha384-CfCrinSRH2IR6a4e6fy2q6ioOX7O6Mtm1L9vRvFZ1trBncWmMePhzvafv7oIcWiW" crossorigin="anonymous">
+    <!--? boot_js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <!--? boo_icon  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--? font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <!--? css -->
+    <link rel="stylesheet" href="assets/css/stayl.css">
+</head>
+
+<body data-bs-theme="dark1">
+    <div class="container-fluid ">
+        <div class="row">
+            <!--? start side bar  -->
+            <div class="col-2 d-none d-lg-block min-vh-100 shadow">
+                <div>
+                    <div class="border-bottom border-1">
+                        <a class="text-decoration-none d-flex align-items-center" href="">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                class="fs-4 text-warning me-1 duo-icon duo-icon-box-2" data-duoicon="box-2">
+                                <path fill="currentColor"
+                                    d="m20.765 7.982.022.19.007.194v7.268a2.5 2.5 0 0 1-1.099 2.07l-.15.095-6.295 3.634-.124.067-.126.06v-8.99l7.765-4.588Z"
+                                    class="duoicon-secondary-layer" opacity=".3"></path>
+                                <path fill="currentColor"
+                                    d="m13.25 2.567 6.294 3.634c.05.03.1.06.148.092L12 10.838 4.308 6.293a2.81 2.81 0 0 1 .148-.092l6.294-3.634a2.498 2.498 0 0 1 2.5 0Z"
+                                    class="duoicon-primary-layer"></path>
+                                <path fill="currentColor"
+                                    d="M3.235 7.982 11 12.571v8.988a2.339 2.339 0 0 1-.25-.126l-6.294-3.634a2.502 2.502 0 0 1-1.25-2.165V8.366c0-.13.01-.258.03-.384h-.001Z"
+                                    class="duoicon-secondary-layer" opacity=".3"></path>
+                            </svg>
+                            <span class="text-success-emphasis fw-bold fs-5 ps-1">داشبورد</span>
+                        </a>
+                    </div>
+                    <ul class="nav flex-column nav-pills mt-2">
+                        <li class="nav-item">
+                            <a href="" class="nav-link  active">داشبورد</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="nav-link text-secondary-emphasis ">گفتوگو</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="nav-link text-secondary-emphasis ">تیکت ها</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="nav-link text-secondary-emphasis ">مالی</a>
+                        </li>
+                        <li class="nav-item">
+                            <div class="accordion accordion-flush" id="accordionFlushExample">
+                                <div class="accordion-item">
+
+                                    <a class="accordion-button nav-link py-2 px-3 fw-normal collapsed text-decoration-none text-secondary-emphasis"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne"
+                                        aria-expanded="false" aria-controls="flush-collapseOne">
+                                        صفحات
+                                    </a>
+
+                                    <div id="flush-collapseOne" class="accordion-collapse collapse"
+                                        data-bs-parent="#accordionFlushExample">
+                                        <ul class=" small">
+                                            <li class="nav-item">
+                                                <a class="nav-link text-secondary-emphasis px-0" href="">صفحه 1</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link text-secondary-emphasis px-0" href="">صفحه 2</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link text-secondary-emphasis px-0" href="">صفحه 3</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="nav-link text-secondary-emphasis ">پروژها</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="nav-link text-secondary-emphasis ">مهارت های من</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!--? start main  -->
+
+            <div class="col-12 col-lg-10 ">
+                <div class="px-2 px-lg-3">
+                    <!--? header  -->
+                    <div class="row py-1 border-bottom border-1 align-items-center">
+                        <div class="col-4">
+                            <div>
+                                <input type="text" class="form-control d-none d-lg-block" placeholder="جستجو">
+                                <button class="btn p-0 m-0 d-lg-none" type="button" data-bs-toggle="offcanvas"
+                                    data-bs-target="#offcanvasExample">
+                                    <i class="bi bi-list fs-3"></i>
+                                </button>
+                                <div class="offcanvas offcanvas-start d-lg-none" id="offcanvasExample">
+                                    <div class="px-2">
+                                        <div>
+                                            <div class="border-bottom border-1">
+                                                <a class="text-decoration-none d-flex align-items-center" href="">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40"
+                                                        viewBox="0 0 24 24"
+                                                        class="fs-4 text-warning me-1 duo-icon duo-icon-box-2"
+                                                        data-duoicon="box-2">
+                                                        <path fill="currentColor"
+                                                            d="m20.765 7.982.022.19.007.194v7.268a2.5 2.5 0 0 1-1.099 2.07l-.15.095-6.295 3.634-.124.067-.126.06v-8.99l7.765-4.588Z"
+                                                            class="duoicon-secondary-layer" opacity=".3"></path>
+                                                        <path fill="currentColor"
+                                                            d="m13.25 2.567 6.294 3.634c.05.03.1.06.148.092L12 10.838 4.308 6.293a2.81 2.81 0 0 1 .148-.092l6.294-3.634a2.498 2.498 0 0 1 2.5 0Z"
+                                                            class="duoicon-primary-layer"></path>
+                                                        <path fill="currentColor"
+                                                            d="M3.235 7.982 11 12.571v8.988a2.339 2.339 0 0 1-.25-.126l-6.294-3.634a2.502 2.502 0 0 1-1.25-2.165V8.366c0-.13.01-.258.03-.384h-.001Z"
+                                                            class="duoicon-secondary-layer" opacity=".3"></path>
+                                                    </svg>
+                                                    <span class="text-success-emphasis fw-bold fs-5 ps-1">داشبورد</span>
+                                                </a>
+                                            </div>
+                                            <ul class="nav flex-column nav-pills mt-2">
+                                                <li class="nav-item">
+                                                    <a href="" class="nav-link  active">داشبورد</a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a href="" class="nav-link text-secondary-emphasis ">گفتوگو</a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a href="" class="nav-link text-secondary-emphasis ">تیکت ها</a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a href="" class="nav-link text-secondary-emphasis ">مالی</a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <div class="accordion accordion-flush" id="accordionFlushExample">
+                                                        <div class="accordion-item">
+
+                                                            <a class="accordion-button nav-link py-2 px-3 fw-normal collapsed text-decoration-none text-secondary-emphasis"
+                                                                type="button" data-bs-toggle="collapse"
+                                                                data-bs-target="#flush-collapseOne"
+                                                                aria-expanded="false" aria-controls="flush-collapseOne">
+                                                                صفحات
+                                                            </a>
+
+                                                            <div id="flush-collapseOne"
+                                                                class="accordion-collapse collapse"
+                                                                data-bs-parent="#accordionFlushExample">
+                                                                <ul class=" small">
+                                                                    <li class="nav-item">
+                                                                        <a class="nav-link text-secondary-emphasis px-0"
+                                                                            href="">صفحه 1</a>
+                                                                    </li>
+                                                                    <li class="nav-item">
+                                                                        <a class="nav-link text-secondary-emphasis px-0"
+                                                                            href="">صفحه 2</a>
+                                                                    </li>
+                                                                    <li class="nav-item">
+                                                                        <a class="nav-link text-secondary-emphasis px-0"
+                                                                            href="">صفحه 3</a>
+                                                                    </li>
+                                                                </ul>
+                                                            </div>
+                                                        </div>
+
+                                                    </div>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a href="" class="nav-link text-secondary-emphasis ">پروژها</a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a href="" class="nav-link text-secondary-emphasis ">مهارت های
+                                                        من</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class=" d-flex justify-content-end align-items-center ">
+                                <!--? theme dropdown  -->
+                                <div class="dropdown">
+                                    <button data-bs-toggle="dropdown"
+                                        class="btn btn-outline-primary btn-sm dropdown-toggle">
+                                        تغیر تم
+                                    </button>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a href="" class="dropdown-item">
+                                                <i class="bi bi-moon"></i>
+                                                <span>تاریک</span>
+                                            </a>
+
+                                        </li>
+                                        <li>
+                                            <a href="" class="dropdown-item active">
+                                                <i class="bi bi-moon"></i>
+                                                <span>روشن</span>
+                                            </a>
+
+                                        </li>
+                                    </ul>
+
+
+
+                                </div>
+                                <!--? profile dropdown  -->
+                                <div class="dropdown">
+                                    <button class="btn border-0 py-0" data-bs-toggle="dropdown">
+                                        <img src=" assets/imgs/photo-6.jpg " class=" rounded-circle img-thumbnail"
+                                            width="50" height="50" alt="">
+                                    </button>
+                                    <div class="dropdown-menu" style="width: 250px;">
+                                        <div class="d-flex flex-column align-items-center">
+                                            <div>
+                                                <img src="assets/imgs/photo-6.jpg" width="50" height="50"
+                                                    class="rounded-circle" alt="">
+                                            </div>
+                                            <div class="d-flex align-items-center py-2">
+                                                <span class="spinner-grow spinner-grow-sm text-success me-1"> </span>
+                                                <span class="small fw-semibold">حسن چوپانی</span>
+                                            </div>
+                                            <ul class="nav px-2 flex-column w-100 ">
+                                                <li class="nav-item">
+                                                    <a href="" class="nav-link text-secondary-emphasis">
+                                                        <i class="bi bi-person fs-6 pe-1"></i>
+                                                        <span class="small">حساب کاربری</span>
+                                                    </a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a href="" class="nav-link text-secondary-emphasis">
+                                                        <i class="bi bi-gear fs-6 pe-1"></i>
+                                                        <span class="small">تنظیمات</span>
+                                                    </a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a href="" class="nav-link text-secondary-emphasis">
+                                                        <i class="bi bi-coin  fs-6 pe-1"></i>
+                                                        <span class="small"> مالی</span>
+                                                    </a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a href="" class="nav-link text-secondary-emphasis">
+                                                        <i class="bi bi-person-add fs-6 pe-1"></i>
+                                                        <span class="small">افزودن حساب</span>
+                                                    </a>
+                                                </li>
+                                                <li>
+                                                    <hr class="dropdown-divider m-0">
+                                                </li>
+                                                <li class="nav-item">
+                                                    <button class="btn btn-outline-secondary mt-1 w-100">
+                                                        <i class="bi bi-box-arrow-right"></i>
+                                                        <span>خروج</span>
+                                                    </button>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--? ticket  -->
+                    <div class="row my-3 g-3 ">
+                        <div class="col-12 col-sm-6 col-lg-3 ">
+                            <div class="card bg-info-subtle shadow">
+                                <div class="card-body  position-relative">
+                                    <span class="small">تعداد همه تیکت ها</span>
+                                    <span class="d-block fs-2 fw-bold pt-1">128</span>
+                                    <i
+                                        class="bi bi-pen position-absolute top-50 end-0 translate-middle fs-1 opacity-50 "></i>
+                                </div>
+
+                                <div class="card-footer">
+                                    <a href=""
+                                        class="icon-link icon-link-hover d-flex justify-content-center align-items-center text-decoration-none text-secondary-emphasis">
+                                        <span>مشاهده</span>
+                                        <i class="bi bi-arrow-left"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-3 ">
+                            <div class="card bg-warning-subtle shadow">
+                                <div class="card-body  position-relative">
+                                    <span class="small">در دست ادقام</span>
+                                    <span class="d-block fs-2 fw-bold pt-1">3</span>
+                                    <i
+                                        class="bi bi-book position-absolute top-50 end-0 translate-middle fs-1 opacity-50 "></i>
+                                </div>
+
+
+
+                                <div class="card-footer">
+                                    <a href=""
+                                        class="icon-link icon-link-hover d-flex justify-content-center align-items-center text-decoration-none text-secondary-emphasis">
+                                        <span>مشاهده</span>
+                                        <i class="bi bi-arrow-left"></i>
+                                    </a>
+                                </div>
+
+
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-3 ">
+                            <div class="card bg-success-subtle shadow">
+                                <div class="card-body  position-relative">
+                                    <span class="small">انجام شده</span>
+                                    <span class="d-block fs-2 fw-bold pt-1">73</span>
+                                    <i
+                                        class="bi bi-check2-all position-absolute top-50 end-0 translate-middle fs-1 opacity-50 "></i>
+                                </div>
+
+
+
+                                <div class="card-footer">
+                                    <a href=""
+                                        class="icon-link icon-link-hover d-flex justify-content-center align-items-center text-decoration-none text-secondary-emphasis">
+                                        <span>مشاهده</span>
+                                        <i class="bi bi-arrow-left"></i>
+                                    </a>
+                                </div>
+
+
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-3 ">
+                            <div class="card bg-danger-subtle shadow">
+                                <div class="card-body  position-relative">
+                                    <span class="small"> دیده نشده</span>
+                                    <span class="d-block fs-2 fw-bold pt-1">19</span>
+                                    <i
+                                        class="bi bi-eye-slash position-absolute top-50 end-0 translate-middle fs-1 opacity-50 "></i>
+                                </div>
+
+
+
+                                <div class="card-footer">
+                                    <a href=""
+                                        class="icon-link icon-link-hover d-flex justify-content-center align-items-center text-decoration-none text-secondary-emphasis">
+                                        <span>مشاهده</span>
+                                        <i class="bi bi-arrow-left"></i>
+                                    </a>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row g-3 mb-3">
+                        <!--? active projects  -->
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-header d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold">پروژ های فعال</span>
+                                    <a href=""
+                                        class="small text-secondary-emphasis text-decoration-none icon-link icon-link-hover">
+                                        <span>همه</span>
+                                        <i class="bi bi-arrow-left-short"></i>
+                                    </a>
+                                </div>
+                                <div class="card-body p-0">
+                                    <div class="table-responsive">
+                                        <table class="table align-middle active_porjects">
+                                            <thead>
+                                                <tr>
+                                                    <th>عنوان</th>
+                                                    <th>وضعیت</th>
+                                                    <th>مدیر</th>
+                                                    <th>اخرین تغیر</th>
+                                                    <th>اعضای تیم</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td class="d-flex align-items-center">
+                                                        <img src="assets/imgs/photo-2.jpg" class="rounded-circle"
+                                                            width="50" height="50" alt="">
+                                                        <div class="d-flex flex-column ms-1">
+                                                            <span class="fw-bold">Cafe Vegan</span>
+                                                            <span class="small text-secondary">شرکت اذرمهر
+                                                                پردازش قهستان</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>
+                                                        <span class="badge bg-success-subtle text-success">انجام
+                                                            شده</span>
+
+                                                    </td>
+                                                    <td>
+                                                        <img src="assets/imgs/download.jpg" class="rounded-circle"
+                                                            width="35" height="35 " alt="">
+                                                        <span class="fw-semibold small ps-1"> سیدایمان فیض بخش</span>
+                                                    </td>
+                                                    <td class="small text-secondary">
+                                                        12 ابان 1405
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex flex-nowrap ">
+                                                            <img src="assets/imgs/photo-4.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle "
+                                                                width="30" height="30" alt="">
+                                                            <img src="assets/imgs/photo-2.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle mr-n10"
+                                                                width="30" height="30" alt="">
+                                                            <img src="assets/imgs/photo-5.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle mr-n10"
+                                                                width="30" height="30" alt="">
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="d-flex align-items-center">
+                                                        <img src="assets/imgs/photo-2.jpg" class="rounded-circle"
+                                                            width="50" height="50" alt="">
+                                                        <div class="d-flex flex-column ms-1">
+                                                            <span class="fw-bold">Cafe Vegan</span>
+                                                            <span class="small text-secondary">شرکت اذرمهر
+                                                                پردازش قهستان</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>
+                                                        <span class="badge bg-success-subtle text-success">انجام
+                                                            شده</span>
+
+                                                    </td>
+                                                    <td>
+                                                        <img src="assets/imgs/download.jpg" class="rounded-circle"
+                                                            width="35" height="35 " alt="">
+                                                        <span class="fw-semibold small ps-1"> سیدایمان فیض بخش</span>
+                                                    </td>
+                                                    <td class="small text-secondary">
+                                                        12 ابان 1405
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex flex-nowrap ">
+                                                            <img src="assets/imgs/photo-4.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle "
+                                                                width="30" height="30" alt="">
+                                                            <img src="assets/imgs/photo-2.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle mr-n10"
+                                                                width="30" height="30" alt="">
+                                                            <img src="assets/imgs/photo-5.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle mr-n10"
+                                                                width="30" height="30" alt="">
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="d-flex align-items-center">
+                                                        <img src="assets/imgs/photo-2.jpg" class="rounded-circle"
+                                                            width="50" height="50" alt="">
+                                                        <div class="d-flex flex-column ms-1">
+                                                            <span class="fw-bold">Cafe Vegan</span>
+                                                            <span class="small text-secondary">شرکت اذرمهر
+                                                                پردازش قهستان</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>
+                                                        <span class="badge bg-success-subtle text-success">انجام
+                                                            شده</span>
+
+                                                    </td>
+                                                    <td>
+                                                        <img src="assets/imgs/download.jpg" class="rounded-circle"
+                                                            width="35" height="35 " alt="">
+                                                        <span class="fw-semibold small ps-1"> سیدایمان فیض بخش</span>
+                                                    </td>
+                                                    <td class="small text-secondary">
+                                                        12 ابان 1405
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex flex-nowrap ">
+                                                            <img src="assets/imgs/photo-4.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle "
+                                                                width="30" height="30" alt="">
+                                                            <img src="assets/imgs/photo-2.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle mr-n10"
+                                                                width="30" height="30" alt="">
+                                                            <img src="assets/imgs/photo-5.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle mr-n10"
+                                                                width="30" height="30" alt="">
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="d-flex align-items-center">
+                                                        <img src="assets/imgs/photo-2.jpg" class="rounded-circle"
+                                                            width="50" height="50" alt="">
+                                                        <div class="d-flex flex-column ms-1">
+                                                            <span class="fw-bold">Cafe Vegan</span>
+                                                            <span class="small text-secondary">شرکت اذرمهر
+                                                                پردازش قهستان</span>
+                                                        </div>
+                                                    </td>
+                                                    <td>
+                                                        <span class="badge bg-success-subtle text-success">انجام
+                                                            شده</span>
+
+                                                    </td>
+                                                    <td>
+                                                        <img src="assets/imgs/download.jpg" class="rounded-circle"
+                                                            width="35" height="35 " alt="">
+                                                        <span class="fw-semibold small ps-1"> سیدایمان فیض بخش</span>
+                                                    </td>
+                                                    <td class="small text-secondary">
+                                                        12 ابان 1405
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex flex-nowrap ">
+                                                            <img src="assets/imgs/photo-4.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle "
+                                                                width="30" height="30" alt="">
+                                                            <img src="assets/imgs/photo-2.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle mr-n10"
+                                                                width="30" height="30" alt="">
+                                                            <img src="assets/imgs/photo-5.jpg"
+                                                                class="shadow border border-2 border-light rounded-circle mr-n10"
+                                                                width="30" height="30" alt="">
+                                                        </div>
+                                                    </td>
+                                                </tr>
+
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <!--? last activities  -->
+                        <div class="col-12 col-md-6">
+                            <div class="card">
+                                <div class="card-header d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold">فعالیت های اخیر</span>
+                                    <a href=""
+                                        class="small text-secondary-emphasis text-decoration-none icon-link icon-link-hover">
+                                        <span>همه</span>
+                                        <i class="bi bi-arrow-left-short"></i>
+                                    </a>
+                                </div>
+                                <div class="card-body">
+                                    <ul class="list-unstyled last-activity mb-0">
+                                        <li class="d-flex pb-2">
+                                            <span
+                                                class="position-relative rounded-circle d-flex align-items-center justify-content-center bg-primary-subtle text-primary">
+                                                <i class="bi bi-share pt-1"></i>
+                                            </span>
+                                            <div class="ps-2">
+                                                <div>
+                                                    <span class="fw-semibold">حسن چوپانی</span>
+                                                    <span class="x-small text-secondary">1ساعت پیش</span>
+                                                </div>
+                                                <p class="small text-secondary">اشتراک گزاری محصولات</p>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex pb-2">
+                                            <span
+                                                class="position-relative rounded-circle d-flex align-items-center justify-content-center bg-primary-subtle text-primary">
+                                                <i class="bi bi-share pt-1"></i>
+                                            </span>
+                                            <div class="ps-2">
+                                                <div>
+                                                    <span class="fw-semibold">امیر حسین شاهدی</span>
+                                                    <span class="x-small text-secondary">1ساعت پیش</span>
+                                                </div>
+                                                <p class="small text-secondary">اشتراک گزاری محصولات</p>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex pb-2">
+                                            <span
+                                                class="position-relative rounded-circle d-flex align-items-center justify-content-center bg-primary-subtle text-primary">
+                                                <i class="bi bi-share pt-1"></i>
+                                            </span>
+                                            <div class="ps-2">
+                                                <div>
+                                                    <span class="fw-semibold">علی خزایی</span>
+                                                    <span class="x-small text-secondary">1ساعت پیش</span>
+                                                </div>
+                                                <p class="small text-secondary">اشتراک گزاری محصولات</p>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex pb-2">
+                                            <span
+                                                class="position-relative rounded-circle d-flex align-items-center justify-content-center bg-primary-subtle text-primary">
+                                                <i class="bi bi-chat-left-dots pt-1"></i>
+                                            </span>
+                                            <div class="ps-2">
+                                                <div>
+                                                    <span class="fw-semibold">محسن خاکستری</span>
+                                                    <span class="x-small text-secondary">دیروز</span>
+                                                </div>
+                                                <p class="small text-secondary">ثبت نظر روی رابط کاربری سایت</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+                        </div>
+                        <!--? skills  -->
+                        <div class="col-12 col-md-6">
+                            <div class="card">
+                                <div class="card-header d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold">مهارت های من</span>
+                                    <a href=""
+                                        class="small text-secondary-emphasis text-decoration-none icon-link icon-link-hover">
+                                        <span>همه</span>
+                                        <i class="bi bi-arrow-left-short"></i>
+                                    </a>
+                                </div>
+                                <div class="card-body">
+                                    <table class="table align-middle text-nowrap">
+                                        <thead>
+                                            <tr>
+                                                <th class="w-50">عنوان</th>
+                                                <th class="w-50">میزان</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td class="d-flex align-items-center">
+                                                    <img src="assets/imgs/html.webp" width="32" height="32" alt="">
+                                                    <div class="d-flex flex-column ps-1">
+                                                        <span class="fw-semibold">HTML</span>
+                                                        <span class="small text-secondary">زبان نشانه گذاری</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="progress">
+                                                        <div class="progress-bar bg-danger pt-1" style="width: 75% ;">
+                                                            75%
+                                                        </div>
+
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="d-flex align-items-center">
+                                                    <img src="assets/imgs/css-icon.webp" width="32" height="32" alt="">
+                                                    <div class="d-flex flex-column ps-1">
+                                                        <span class="fw-semibold">css</span>
+                                                        <span class="small text-secondary">زبان استایل دهی</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="progress">
+                                                        <div class="progress-bar bg-primary pt-1" style="width: 60% ;">
+                                                            60%
+                                                        </div>
+
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="d-flex align-items-center">
+                                                    <img src="assets/imgs/Bootstrap_logo.svg.png" width="32" height="32"
+                                                        alt="">
+                                                    <div class="d-flex flex-column ps-1">
+                                                        <span class="fw-semibold">bootstrap</span>
+                                                        <span class="small text-secondary">فریم ورک فرانت اند</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="progress">
+                                                        <div class="progress-bar bg-info pt-1" style="width: 55% ;">
+                                                            55%
+                                                        </div>
+
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="d-flex align-items-center">
+                                                    <img src="assets/imgs/javascript-logo-javascript-icon-transparent-free-png.webp"
+                                                        width="32" height="32" alt="">
+                                                    <div class="d-flex flex-column ps-1">
+                                                        <span class="fw-semibold">java script </span>
+                                                        <span class="small text-secondary">زبان برنامه نویسی</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="progress">
+                                                        <div class="progress-bar bg-warning pt-1" style="width: 25% ;">
+                                                            25%
+                                                        </div>
+
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+</body>
+
+</html>
